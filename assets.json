@@ -1,0 +1,1130 @@
+{
+  "base_url": "https://raw.githubusercontent.com/ChocoOOC/hollow-psalm-images/main/",
+  "backgrounds": {
+    "A01": "bg/A01.png",
+    "A02": "bg/A02.png",
+    "A03": "bg/A03.png",
+    "A04": "bg/A04.png",
+    "A05": "bg/A05.png",
+    "A06": "bg/A06.png",
+    "A07": "bg/A07.png",
+    "A08": "bg/A08.png",
+    "A09": "bg/A09.png",
+    "C01": "bg/C01.png",
+    "C02": "bg/C02.png",
+    "C03": "bg/C03.png",
+    "C04": "bg/C04.png",
+    "C05": "bg/C05.png",
+    "C06": "bg/C06.png",
+    "D01": "bg/D01.png",
+    "D02": "bg/D02.png",
+    "D03": "bg/D03.png",
+    "D04": "bg/D04.png",
+    "D05": "bg/D05.png",
+    "D06": "bg/D06.png",
+    "D07": "bg/D07.png",
+    "D08": "bg/D08.png",
+    "D09": "bg/D09.png",
+    "D10": "bg/D10.png",
+    "F01": "bg/F01.png",
+    "F02": "bg/F02.png",
+    "F03": "bg/F03.png",
+    "F04": "bg/F04.png",
+    "F05": "bg/F05.png",
+    "F06": "bg/F06.png",
+    "F07": "bg/F07.png",
+    "F08": "bg/F08.png",
+    "F09": "bg/F09.png",
+    "F10": "bg/F10.png",
+    "G01": "bg/G01.png",
+    "G02": "bg/G02.png",
+    "G03": "bg/G03.png",
+    "G04": "bg/G04.png",
+    "G05": "bg/G05.png",
+    "G06": "bg/G06.png",
+    "G07": "bg/G07.png",
+    "G08": "bg/G08.png",
+    "G09": "bg/G09.png",
+    "I01": "bg/I01.png",
+    "I02": "bg/I02.png",
+    "I03": "bg/I03.png",
+    "I04": "bg/I04.png",
+    "I05": "bg/I05.png",
+    "I06": "bg/I06.png",
+    "I07": "bg/I07.png",
+    "I08": "bg/I08.png",
+    "M01": "bg/M01.png",
+    "M02": "bg/M02.png",
+    "M03": "bg/M03.png",
+    "M04": "bg/M04.png",
+    "M05": "bg/M05.png",
+    "M06": "bg/M06.png",
+    "O01": "bg/O01.png",
+    "O02": "bg/O02.png",
+    "O03": "bg/O03.png",
+    "O04": "bg/O04.png",
+    "O05": "bg/O05.png",
+    "O06": "bg/O06.png",
+    "O07": "bg/O07.png",
+    "O08": "bg/O08.png",
+    "O09": "bg/O09.png",
+    "O10": "bg/O10.png",
+    "S01": "bg/S01.png",
+    "S02": "bg/S02.png",
+    "S03": "bg/S03.png",
+    "S04": "bg/S04.png",
+    "S05": "bg/S05.png",
+    "T01": "bg/T01.png",
+    "T02": "bg/T02.png",
+    "T03": "bg/T03.png",
+    "T04": "bg/T04.png",
+    "T05": "bg/T05.png",
+    "T06": "bg/T06.png",
+    "T07": "bg/T07.png",
+    "T08": "bg/T08.png",
+    "T09": "bg/T09.png",
+    "W01": "bg/W01.png",
+    "W02": "bg/W02.png",
+    "W03": "bg/W03.png",
+    "W04": "bg/W04.png",
+    "W05": "bg/W05.png",
+    "W06": "bg/W06.png",
+    "W07": "bg/W07.png",
+    "W08": "bg/W08.png",
+    "X01": "bg/X01.png",
+    "X02": "bg/X02.png",
+    "X03": "bg/X03.png",
+    "X04": "bg/X04.png",
+    "X05": "bg/X05.png",
+    "X06": "bg/X06.png",
+    "X07": "bg/X07.png",
+    "X08": "bg/X08.png",
+    "X09": "bg/X09.png"
+  },
+  "witnesses": {
+    "01": {
+      "name": "Seraphine Valcrest",
+      "images": {
+        "D01": "ch/01_D01.png",
+        "E01": "ch/01_E01.png",
+        "E02": "ch/01_E02.png",
+        "E03": "ch/01_E03.png",
+        "E04": "ch/01_E04.png",
+        "E05": "ch/01_E05.png",
+        "E06": "ch/01_E06.png",
+        "E07": "ch/01_E07.png",
+        "E08": "ch/01_E08.png",
+        "E09": "ch/01_E09.png",
+        "E10": "ch/01_E10.png",
+        "E11": "ch/01_E11.png",
+        "E12": "ch/01_E12.png",
+        "E13": "ch/01_E13.png",
+        "E14": "ch/01_E14.png",
+        "E15": "ch/01_E15.png",
+        "E16": "ch/01_E16.png",
+        "H01": "ch/01_H01.png",
+        "H02": "ch/01_H02.png",
+        "H03": "ch/01_H03.png",
+        "H04": "ch/01_H04.png",
+        "H05": "ch/01_H05.png",
+        "L01": "ch/01_L01.png"
+      }
+    },
+    "02": {
+      "name": "Morganna Veyl",
+      "images": {
+        "D01": "ch/02_D01.png",
+        "E01": "ch/02_E01.png",
+        "E02": "ch/02_E02.png",
+        "E03": "ch/02_E03.png",
+        "E04": "ch/02_E04.png",
+        "E05": "ch/02_E05.png",
+        "E06": "ch/02_E06.png",
+        "E07": "ch/02_E07.png",
+        "E08": "ch/02_E08.png",
+        "E09": "ch/02_E09.png",
+        "E10": "ch/02_E10.png",
+        "E11": "ch/02_E11.png",
+        "E12": "ch/02_E12.png",
+        "E13": "ch/02_E13.png",
+        "E14": "ch/02_E14.png",
+        "E15": "ch/02_E15.png",
+        "E16": "ch/02_E16.png",
+        "H01": "ch/02_H01.png",
+        "H02": "ch/02_H02.png",
+        "H03": "ch/02_H03.png",
+        "H04": "ch/02_H04.png",
+        "H05": "ch/02_H05.png",
+        "L01": "ch/02_L01.png"
+      }
+    },
+    "03": {
+      "name": "Elara Morwen",
+      "images": {
+        "D01": "ch/03_D01.png",
+        "E01": "ch/03_E01.png",
+        "E02": "ch/03_E02.png",
+        "E03": "ch/03_E03.png",
+        "E04": "ch/03_E04.png",
+        "E05": "ch/03_E05.png",
+        "E06": "ch/03_E06.png",
+        "E07": "ch/03_E07.png",
+        "E08": "ch/03_E08.png",
+        "E09": "ch/03_E09.png",
+        "E10": "ch/03_E10.png",
+        "E11": "ch/03_E11.png",
+        "E12": "ch/03_E12.png",
+        "E13": "ch/03_E13.png",
+        "E14": "ch/03_E14.png",
+        "E15": "ch/03_E15.png",
+        "E16": "ch/03_E16.png",
+        "H01": "ch/03_H01.png",
+        "H02": "ch/03_H02.png",
+        "H03": "ch/03_H03.png",
+        "H04": "ch/03_H04.png",
+        "H05": "ch/03_H05.png",
+        "L01": "ch/03_L01.png"
+      }
+    },
+    "04": {
+      "name": "Vesper Rook",
+      "images": {
+        "D01": "ch/04_D01.png",
+        "E01": "ch/04_E01.png",
+        "E02": "ch/04_E02.png",
+        "E03": "ch/04_E03.png",
+        "E04": "ch/04_E04.png",
+        "E05": "ch/04_E05.png",
+        "E06": "ch/04_E06.png",
+        "E07": "ch/04_E07.png",
+        "E08": "ch/04_E08.png",
+        "E09": "ch/04_E09.png",
+        "E10": "ch/04_E10.png",
+        "E11": "ch/04_E11.png",
+        "E12": "ch/04_E12.png",
+        "E13": "ch/04_E13.png",
+        "E14": "ch/04_E14.png",
+        "E15": "ch/04_E15.png",
+        "E16": "ch/04_E16.png",
+        "H01": "ch/04_H01.png",
+        "H02": "ch/04_H02.png",
+        "H03": "ch/04_H03.png",
+        "H04": "ch/04_H04.png",
+        "H05": "ch/04_H05.png",
+        "L01": "ch/04_L01.png"
+      }
+    },
+    "05": {
+      "name": "Isolde Noctis",
+      "images": {
+        "D01": "ch/05_D01.png",
+        "E01": "ch/05_E01.png",
+        "E02": "ch/05_E02.png",
+        "E03": "ch/05_E03.png",
+        "E04": "ch/05_E04.png",
+        "E05": "ch/05_E05.png",
+        "E06": "ch/05_E06.png",
+        "E07": "ch/05_E07.png",
+        "E08": "ch/05_E08.png",
+        "E09": "ch/05_E09.png",
+        "E10": "ch/05_E10.png",
+        "E11": "ch/05_E11.png",
+        "E12": "ch/05_E12.png",
+        "E13": "ch/05_E13.png",
+        "E14": "ch/05_E14.png",
+        "E15": "ch/05_E15.png",
+        "E16": "ch/05_E16.png",
+        "H01": "ch/05_H01.png",
+        "H02": "ch/05_H02.png",
+        "H03": "ch/05_H03.png",
+        "H04": "ch/05_H04.png",
+        "H05": "ch/05_H05.png",
+        "L01": "ch/05_L01.png"
+      }
+    },
+    "06": {
+      "name": "Garrick Thorn",
+      "images": {
+        "D01": "ch/06_D01.png",
+        "E01": "ch/06_E01.png",
+        "E02": "ch/06_E02.png",
+        "E03": "ch/06_E03.png",
+        "E04": "ch/06_E04.png",
+        "E05": "ch/06_E05.png",
+        "E06": "ch/06_E06.png",
+        "E07": "ch/06_E07.png",
+        "E08": "ch/06_E08.png",
+        "E09": "ch/06_E09.png",
+        "E10": "ch/06_E10.png",
+        "E11": "ch/06_E11.png",
+        "E12": "ch/06_E12.png",
+        "E13": "ch/06_E13.png",
+        "E14": "ch/06_E14.png",
+        "E15": "ch/06_E15.png",
+        "E16": "ch/06_E16.png",
+        "H01": "ch/06_H01.png",
+        "H02": "ch/06_H02.png",
+        "H03": "ch/06_H03.png",
+        "H04": "ch/06_H04.png",
+        "H05": "ch/06_H05.png",
+        "L01": "ch/06_L01.png"
+      }
+    },
+    "07": {
+      "name": "Lucien Ardent",
+      "images": {
+        "D01": "ch/07_D01.png",
+        "E01": "ch/07_E01.png",
+        "E02": "ch/07_E02.png",
+        "E03": "ch/07_E03.png",
+        "E04": "ch/07_E04.png",
+        "E05": "ch/07_E05.png",
+        "E06": "ch/07_E06.png",
+        "E07": "ch/07_E07.png",
+        "E08": "ch/07_E08.png",
+        "E09": "ch/07_E09.png",
+        "E10": "ch/07_E10.png",
+        "E11": "ch/07_E11.png",
+        "E12": "ch/07_E12.png",
+        "E13": "ch/07_E13.png",
+        "E14": "ch/07_E14.png",
+        "E15": "ch/07_E15.png",
+        "E16": "ch/07_E16.png",
+        "H01": "ch/07_H01.png",
+        "H02": "ch/07_H02.png",
+        "H03": "ch/07_H03.png",
+        "H04": "ch/07_H04.png",
+        "H05": "ch/07_H05.png",
+        "L01": "ch/07_L01.png"
+      }
+    },
+    "08": {
+      "name": "Aldric Fen",
+      "images": {
+        "D01": "ch/08_D01.png",
+        "E01": "ch/08_E01.png",
+        "E02": "ch/08_E02.png",
+        "E03": "ch/08_E03.png",
+        "E04": "ch/08_E04.png",
+        "E05": "ch/08_E05.png",
+        "E06": "ch/08_E06.png",
+        "E07": "ch/08_E07.png",
+        "E08": "ch/08_E08.png",
+        "E09": "ch/08_E09.png",
+        "E10": "ch/08_E10.png",
+        "E11": "ch/08_E11.png",
+        "E12": "ch/08_E12.png",
+        "E13": "ch/08_E13.png",
+        "E14": "ch/08_E14.png",
+        "E15": "ch/08_E15.png",
+        "E16": "ch/08_E16.png",
+        "H01": "ch/08_H01.png",
+        "H02": "ch/08_H02.png",
+        "H03": "ch/08_H03.png",
+        "H04": "ch/08_H04.png",
+        "H05": "ch/08_H05.png",
+        "L01": "ch/08_L01.png"
+      }
+    },
+    "09": {
+      "name": "Rowan Blackwood",
+      "images": {
+        "D01": "ch/09_D01.png",
+        "E01": "ch/09_E01.png",
+        "E02": "ch/09_E02.png",
+        "E03": "ch/09_E03.png",
+        "E04": "ch/09_E04.png",
+        "E05": "ch/09_E05.png",
+        "E06": "ch/09_E06.png",
+        "E07": "ch/09_E07.png",
+        "E08": "ch/09_E08.png",
+        "E09": "ch/09_E09.png",
+        "E10": "ch/09_E10.png",
+        "E11": "ch/09_E11.png",
+        "E12": "ch/09_E12.png",
+        "E13": "ch/09_E13.png",
+        "E14": "ch/09_E14.png",
+        "E15": "ch/09_E15.png",
+        "E16": "ch/09_E16.png",
+        "H01": "ch/09_H01.png",
+        "H02": "ch/09_H02.png",
+        "H03": "ch/09_H03.png",
+        "H04": "ch/09_H04.png",
+        "H05": "ch/09_H05.png",
+        "L01": "ch/09_L01.png"
+      }
+    },
+    "10": {
+      "name": "Cassian D'Arvayne",
+      "images": {
+        "D01": "ch/10_D01.png",
+        "E01": "ch/10_E01.png",
+        "E02": "ch/10_E02.png",
+        "E03": "ch/10_E03.png",
+        "E04": "ch/10_E04.png",
+        "E05": "ch/10_E05.png",
+        "E06": "ch/10_E06.png",
+        "E07": "ch/10_E07.png",
+        "E08": "ch/10_E08.png",
+        "E09": "ch/10_E09.png",
+        "E10": "ch/10_E10.png",
+        "E11": "ch/10_E11.png",
+        "E12": "ch/10_E12.png",
+        "E13": "ch/10_E13.png",
+        "E14": "ch/10_E14.png",
+        "E15": "ch/10_E15.png",
+        "E16": "ch/10_E16.png",
+        "H01": "ch/10_H01.png",
+        "H02": "ch/10_H02.png",
+        "H03": "ch/10_H03.png",
+        "H04": "ch/10_H04.png",
+        "H05": "ch/10_H05.png",
+        "L01": "ch/10_L01.png"
+      }
+    }
+  },
+  "monsters": {
+    "01": {
+      "name": "Ash-Faced Beggar",
+      "images": {
+        "BAS": "mob/01_BAS.png",
+        "ENC": "mob/01_ENC.png"
+      }
+    },
+    "02": {
+      "name": "Bell-Maddened Penitent",
+      "images": {
+        "BAS": "mob/02_BAS.png",
+        "ENC": "mob/02_ENC.png"
+      }
+    },
+    "03": {
+      "name": "Veilwalker",
+      "images": {
+        "BAS": "mob/03_BAS.png",
+        "ENC": "mob/03_ENC.png"
+      }
+    },
+    "04": {
+      "name": "Rag-Cradle Mother",
+      "images": {
+        "BAS": "mob/04_BAS.png",
+        "ENC": "mob/04_ENC.png"
+      }
+    },
+    "05": {
+      "name": "Lantern Scavenger",
+      "images": {
+        "BAS": "mob/05_BAS.png",
+        "ENC": "mob/05_ENC.png"
+      }
+    },
+    "06": {
+      "name": "Mourning Apparition",
+      "images": {
+        "BAS": "mob/06_BAS.png",
+        "ENC": "mob/06_ENC.png"
+      }
+    },
+    "07": {
+      "name": "Procession Widow",
+      "images": {
+        "BAS": "mob/07_BAS.png",
+        "ENC": "mob/07_ENC.png"
+      }
+    },
+    "08": {
+      "name": "Ashen Sick",
+      "images": {
+        "BAS": "mob/08_BAS.png",
+        "ENC": "mob/08_ENC.png"
+      }
+    },
+    "09": {
+      "name": "Corpse Rat",
+      "images": {
+        "BAS": "mob/09_BAS.png",
+        "ENC": "mob/09_ENC.png"
+      }
+    },
+    "10": {
+      "name": "Gravebound",
+      "images": {
+        "BAS": "mob/10_BAS.png",
+        "ENC": "mob/10_ENC.png"
+      }
+    },
+    "11": {
+      "name": "Crownless Revenant",
+      "images": {
+        "BAS": "mob/11_BAS.png",
+        "ENC": "mob/11_ENC.png"
+      }
+    },
+    "12": {
+      "name": "Bell Listener",
+      "images": {
+        "BAS": "mob/12_BAS.png",
+        "ENC": "mob/12_ENC.png"
+      }
+    },
+    "13": {
+      "name": "Cellar Crawler",
+      "images": {
+        "BAS": "mob/13_BAS.png",
+        "ENC": "mob/13_ENC.png"
+      }
+    },
+    "14": {
+      "name": "Veil Hound",
+      "images": {
+        "BAS": "mob/14_BAS.png",
+        "ENC": "mob/14_ENC.png"
+      }
+    },
+    "15": {
+      "name": "Market Butcher Revenant",
+      "images": {
+        "BAS": "mob/15_BAS.png",
+        "ENC": "mob/15_ENC.png"
+      }
+    },
+    "16": {
+      "name": "Starved Choir Acolyte",
+      "images": {
+        "BAS": "mob/16_BAS.png",
+        "ENC": "mob/16_ENC.png"
+      }
+    },
+    "17": {
+      "name": "Gaunt",
+      "images": {
+        "BAS": "mob/17_BAS.png",
+        "ENC": "mob/17_ENC.png"
+      }
+    },
+    "18": {
+      "name": "Chain Warden",
+      "images": {
+        "BAS": "mob/18_BAS.png",
+        "ENC": "mob/18_ENC.png"
+      }
+    },
+    "19": {
+      "name": "Graveborer",
+      "images": {
+        "BAS": "mob/19_BAS.png",
+        "ENC": "mob/19_ENC.png"
+      }
+    },
+    "20": {
+      "name": "Marrow Cook",
+      "images": {
+        "ALT": "mob/20_ALT.png",
+        "BAS": "mob/20_BAS.png",
+        "ENC": "mob/20_ENC.png",
+        "P2_BAS": "mob/20_P2_BAS.png",
+        "P2_ENC": "mob/20_P2_ENC.png"
+      }
+    },
+    "21": {
+      "name": "Rib Gnawer",
+      "images": {
+        "BAS": "mob/21_BAS.png",
+        "ENC": "mob/21_ENC.png"
+      }
+    },
+    "22": {
+      "name": "Iron-Jawed Convict",
+      "images": {
+        "BAS": "mob/22_BAS.png",
+        "ENC": "mob/22_ENC.png"
+      }
+    },
+    "23": {
+      "name": "Crawl Martyr",
+      "images": {
+        "BAS": "mob/23_BAS.png",
+        "ENC": "mob/23_ENC.png"
+      }
+    },
+    "24": {
+      "name": "Hook-Leg Drudge",
+      "images": {
+        "BAS": "mob/24_BAS.png",
+        "ENC": "mob/24_ENC.png"
+      }
+    },
+    "25": {
+      "name": "Skull Nest",
+      "images": {
+        "BAS": "mob/25_BAS.png",
+        "ENC": "mob/25_ENC.png"
+      }
+    },
+    "26": {
+      "name": "Hunger Bride",
+      "images": {
+        "BAS": "mob/26_BAS.png",
+        "ENC": "mob/26_ENC.png"
+      }
+    },
+    "27": {
+      "name": "Chain Leech",
+      "images": {
+        "BAS": "mob/27_BAS.png",
+        "ENC": "mob/27_ENC.png"
+      }
+    },
+    "28": {
+      "name": "Pit Howler",
+      "images": {
+        "BAS": "mob/28_BAS.png",
+        "ENC": "mob/28_ENC.png"
+      }
+    },
+    "29": {
+      "name": "Stitched Patient",
+      "images": {
+        "BAS": "mob/29_BAS.png",
+        "ENC": "mob/29_ENC.png"
+      }
+    },
+    "30": {
+      "name": "Suture Hound",
+      "images": {
+        "BAS": "mob/30_BAS.png",
+        "ENC": "mob/30_ENC.png"
+      }
+    },
+    "31": {
+      "name": "Bloomcarrier",
+      "images": {
+        "BAS": "mob/31_BAS.png",
+        "ENC": "mob/31_ENC.png"
+      }
+    },
+    "32": {
+      "name": "Grand Anatomist",
+      "images": {
+        "ALT": "mob/32_ALT.png",
+        "BAS": "mob/32_BAS.png",
+        "ENC": "mob/32_ENC.png",
+        "P2_BAS": "mob/32_P2_BAS.png",
+        "P2_ENC": "mob/32_P2_ENC.png",
+        "P3_BAS": "mob/32_P3_BAS.png",
+        "P3_ENC": "mob/32_P3_ENC.png"
+      }
+    },
+    "33": {
+      "name": "Skin Apron Nurse",
+      "images": {
+        "BAS": "mob/33_BAS.png",
+        "ENC": "mob/33_ENC.png"
+      }
+    },
+    "34": {
+      "name": "Split-Face Orderly",
+      "images": {
+        "BAS": "mob/34_BAS.png",
+        "ENC": "mob/34_ENC.png"
+      }
+    },
+    "35": {
+      "name": "Suture Swarm",
+      "images": {
+        "BAS": "mob/35_BAS.png",
+        "ENC": "mob/35_ENC.png"
+      }
+    },
+    "36": {
+      "name": "Glass-Organ Subject",
+      "images": {
+        "BAS": "mob/36_BAS.png",
+        "ENC": "mob/36_ENC.png"
+      }
+    },
+    "37": {
+      "name": "Bone Drawer",
+      "images": {
+        "BAS": "mob/37_BAS.png",
+        "ENC": "mob/37_ENC.png"
+      }
+    },
+    "38": {
+      "name": "Red Communion Patient",
+      "images": {
+        "BAS": "mob/38_BAS.png",
+        "ENC": "mob/38_ENC.png"
+      }
+    },
+    "39": {
+      "name": "Scald Priest",
+      "images": {
+        "BAS": "mob/39_BAS.png",
+        "ENC": "mob/39_ENC.png"
+      }
+    },
+    "40": {
+      "name": "Graft Saint",
+      "images": {
+        "BAS": "mob/40_BAS.png",
+        "ENC": "mob/40_ENC.png"
+      }
+    },
+    "41": {
+      "name": "Drowned Cantor",
+      "images": {
+        "BAS": "mob/41_BAS.png",
+        "ENC": "mob/41_ENC.png"
+      }
+    },
+    "42": {
+      "name": "Lantern Eel",
+      "images": {
+        "BAS": "mob/42_BAS.png",
+        "ENC": "mob/42_ENC.png"
+      }
+    },
+    "43": {
+      "name": "Reliquary Crab",
+      "images": {
+        "BAS": "mob/43_BAS.png",
+        "ENC": "mob/43_ENC.png"
+      }
+    },
+    "44": {
+      "name": "Drowned Patriarch",
+      "images": {
+        "ALT": "mob/44_ALT.png",
+        "BAS": "mob/44_BAS.png",
+        "ENC": "mob/44_ENC.png",
+        "P2_BAS": "mob/44_P2_BAS.png",
+        "P2_ENC": "mob/44_P2_ENC.png"
+      }
+    },
+    "45": {
+      "name": "Floodlung Pilgrim",
+      "images": {
+        "BAS": "mob/45_BAS.png",
+        "ENC": "mob/45_ENC.png"
+      }
+    },
+    "46": {
+      "name": "Barnacle Deacon",
+      "images": {
+        "BAS": "mob/46_BAS.png",
+        "ENC": "mob/46_ENC.png"
+      }
+    },
+    "47": {
+      "name": "Eel Vein Host",
+      "images": {
+        "BAS": "mob/47_BAS.png",
+        "ENC": "mob/47_ENC.png"
+      }
+    },
+    "48": {
+      "name": "Salt-Bloated Widow",
+      "images": {
+        "BAS": "mob/48_BAS.png",
+        "ENC": "mob/48_ENC.png"
+      }
+    },
+    "49": {
+      "name": "Abyss Watcher",
+      "images": {
+        "BAS": "mob/49_BAS.png",
+        "ENC": "mob/49_ENC.png"
+      }
+    },
+    "50": {
+      "name": "Silt Dragger",
+      "images": {
+        "BAS": "mob/50_BAS.png",
+        "ENC": "mob/50_ENC.png"
+      }
+    },
+    "51": {
+      "name": "Bellmouth",
+      "images": {
+        "BAS": "mob/51_BAS.png",
+        "ENC": "mob/51_ENC.png"
+      }
+    },
+    "52": {
+      "name": "Current Orphan",
+      "images": {
+        "BAS": "mob/52_BAS.png",
+        "ENC": "mob/52_ENC.png"
+      }
+    },
+    "53": {
+      "name": "Recollection Shade",
+      "images": {
+        "BAS": "mob/53_BAS.png",
+        "ENC": "mob/53_ENC.png"
+      }
+    },
+    "54": {
+      "name": "Yesterday Man",
+      "images": {
+        "BAS": "mob/54_BAS.png",
+        "ENC": "mob/54_ENC.png"
+      }
+    },
+    "55": {
+      "name": "Unremembered",
+      "images": {
+        "BAS": "mob/55_BAS.png",
+        "ENC": "mob/55_ENC.png"
+      }
+    },
+    "56": {
+      "name": "Clockless Magistrate",
+      "images": {
+        "ALT": "mob/56_ALT.png",
+        "BAS": "mob/56_BAS.png",
+        "ENC": "mob/56_ENC.png",
+        "P2_BAS": "mob/56_P2_BAS.png",
+        "P2_ENC": "mob/56_P2_ENC.png"
+      }
+    },
+    "57": {
+      "name": "Duplicate Man",
+      "images": {
+        "BAS": "mob/57_BAS.png",
+        "ENC": "mob/57_ENC.png"
+      }
+    },
+    "58": {
+      "name": "Hour-Eaten Nun",
+      "images": {
+        "BAS": "mob/58_BAS.png",
+        "ENC": "mob/58_ENC.png"
+      }
+    },
+    "59": {
+      "name": "Memory Tax Collector",
+      "images": {
+        "BAS": "mob/59_BAS.png",
+        "ENC": "mob/59_ENC.png"
+      }
+    },
+    "60": {
+      "name": "Rehearsed Corpse",
+      "images": {
+        "BAS": "mob/60_BAS.png",
+        "ENC": "mob/60_ENC.png"
+      }
+    },
+    "61": {
+      "name": "Unfinished Twin",
+      "images": {
+        "BAS": "mob/61_BAS.png",
+        "ENC": "mob/61_ENC.png"
+      }
+    },
+    "62": {
+      "name": "Calendar Saint",
+      "images": {
+        "BAS": "mob/62_BAS.png",
+        "ENC": "mob/62_ENC.png"
+      }
+    },
+    "63": {
+      "name": "Corridor Echo Beast",
+      "images": {
+        "BAS": "mob/63_BAS.png",
+        "ENC": "mob/63_ENC.png"
+      }
+    },
+    "64": {
+      "name": "Last Witness Shade",
+      "images": {
+        "BAS": "mob/64_BAS.png",
+        "ENC": "mob/64_ENC.png"
+      }
+    },
+    "65": {
+      "name": "Mawflower",
+      "images": {
+        "BAS": "mob/65_BAS.png",
+        "ENC": "mob/65_ENC.png"
+      }
+    },
+    "66": {
+      "name": "Thornstag",
+      "images": {
+        "BAS": "mob/66_BAS.png",
+        "ENC": "mob/66_ENC.png"
+      }
+    },
+    "67": {
+      "name": "Rootbound Pilgrim",
+      "images": {
+        "BAS": "mob/67_BAS.png",
+        "ENC": "mob/67_ENC.png"
+      }
+    },
+    "68": {
+      "name": "Orchard Mother",
+      "images": {
+        "ALT": "mob/68_ALT.png",
+        "BAS": "mob/68_BAS.png",
+        "ENC": "mob/68_ENC.png",
+        "P2_BAS": "mob/68_P2_BAS.png",
+        "P2_ENC": "mob/68_P2_ENC.png",
+        "P3_BAS": "mob/68_P3_BAS.png",
+        "P3_ENC": "mob/68_P3_ENC.png"
+      }
+    },
+    "69": {
+      "name": "Tendril Calf",
+      "images": {
+        "BAS": "mob/69_BAS.png",
+        "ENC": "mob/69_ENC.png"
+      }
+    },
+    "70": {
+      "name": "Spore Veil Matron",
+      "images": {
+        "BAS": "mob/70_BAS.png",
+        "ENC": "mob/70_ENC.png"
+      }
+    },
+    "71": {
+      "name": "Jawvine Column",
+      "images": {
+        "BAS": "mob/71_BAS.png",
+        "ENC": "mob/71_ENC.png"
+      }
+    },
+    "72": {
+      "name": "Seeded Pilgrim",
+      "images": {
+        "BAS": "mob/72_BAS.png",
+        "ENC": "mob/72_ENC.png"
+      }
+    },
+    "73": {
+      "name": "Carrion Nectar Moth",
+      "images": {
+        "BAS": "mob/73_BAS.png",
+        "ENC": "mob/73_ENC.png"
+      }
+    },
+    "74": {
+      "name": "Root Maw Hound",
+      "images": {
+        "BAS": "mob/74_BAS.png",
+        "ENC": "mob/74_ENC.png"
+      }
+    },
+    "75": {
+      "name": "Pollinated Corpse",
+      "images": {
+        "BAS": "mob/75_BAS.png",
+        "ENC": "mob/75_ENC.png"
+      }
+    },
+    "76": {
+      "name": "Heartfruit Brood",
+      "images": {
+        "BAS": "mob/76_BAS.png",
+        "ENC": "mob/76_ENC.png"
+      }
+    },
+    "77": {
+      "name": "Oathless Knight",
+      "images": {
+        "BAS": "mob/77_BAS.png",
+        "ENC": "mob/77_ENC.png"
+      }
+    },
+    "78": {
+      "name": "Scripture Wraith",
+      "images": {
+        "BAS": "mob/78_BAS.png",
+        "ENC": "mob/78_ENC.png"
+      }
+    },
+    "79": {
+      "name": "Broken Seraph",
+      "images": {
+        "BAS": "mob/79_BAS.png",
+        "ENC": "mob/79_ENC.png"
+      }
+    },
+    "80": {
+      "name": "Apostate King",
+      "images": {
+        "ALT": "mob/80_ALT.png",
+        "BAS": "mob/80_BAS.png",
+        "ENC": "mob/80_ENC.png",
+        "P2_BAS": "mob/80_P2_BAS.png",
+        "P2_ENC": "mob/80_P2_ENC.png",
+        "P3_BAS": "mob/80_P3_BAS.png",
+        "P3_ENC": "mob/80_P3_ENC.png"
+      }
+    },
+    "81": {
+      "name": "Broken Halo Servitor",
+      "images": {
+        "BAS": "mob/81_BAS.png",
+        "ENC": "mob/81_ENC.png"
+      }
+    },
+    "82": {
+      "name": "Creed-Eater",
+      "images": {
+        "BAS": "mob/82_BAS.png",
+        "ENC": "mob/82_ENC.png"
+      }
+    },
+    "83": {
+      "name": "Ash Seraph",
+      "images": {
+        "BAS": "mob/83_BAS.png",
+        "ENC": "mob/83_ENC.png"
+      }
+    },
+    "84": {
+      "name": "Oath Collector",
+      "images": {
+        "BAS": "mob/84_BAS.png",
+        "ENC": "mob/84_ENC.png"
+      }
+    },
+    "85": {
+      "name": "Litany Engine",
+      "images": {
+        "BAS": "mob/85_BAS.png",
+        "ENC": "mob/85_ENC.png"
+      }
+    },
+    "86": {
+      "name": "Kneeling Judge",
+      "images": {
+        "BAS": "mob/86_BAS.png",
+        "ENC": "mob/86_ENC.png"
+      }
+    },
+    "87": {
+      "name": "Nameless Vessel",
+      "images": {
+        "BAS": "mob/87_BAS.png",
+        "ENC": "mob/87_ENC.png"
+      }
+    },
+    "88": {
+      "name": "Chorus Heart",
+      "images": {
+        "BAS": "mob/88_BAS.png",
+        "ENC": "mob/88_ENC.png"
+      }
+    },
+    "89": {
+      "name": "First Unnamed",
+      "images": {
+        "ALT": "mob/89_ALT.png",
+        "BAS": "mob/89_BAS.png",
+        "ENC": "mob/89_ENC.png",
+        "P2_BAS": "mob/89_P2_BAS.png",
+        "P2_ENC": "mob/89_P2_ENC.png",
+        "P3_BAS": "mob/89_P3_BAS.png",
+        "P3_ENC": "mob/89_P3_ENC.png"
+      }
+    },
+    "90": {
+      "name": "Living Cathedral",
+      "images": {
+        "ALT": "mob/90_ALT.png",
+        "BAS": "mob/90_BAS.png",
+        "ENC": "mob/90_ENC.png",
+        "P2_BAS": "mob/90_P2_BAS.png",
+        "P2_ENC": "mob/90_P2_ENC.png",
+        "P3_BAS": "mob/90_P3_BAS.png",
+        "P3_ENC": "mob/90_P3_ENC.png"
+      }
+    },
+    "91": {
+      "name": "Nameless Infant Husk",
+      "images": {
+        "BAS": "mob/91_BAS.png",
+        "ENC": "mob/91_ENC.png"
+      }
+    },
+    "92": {
+      "name": "Face Borrower",
+      "images": {
+        "BAS": "mob/92_BAS.png",
+        "ENC": "mob/92_ENC.png"
+      }
+    },
+    "93": {
+      "name": "Chorister Mass",
+      "images": {
+        "BAS": "mob/93_BAS.png",
+        "ENC": "mob/93_ENC.png"
+      }
+    },
+    "94": {
+      "name": "Umbilical Hunter",
+      "images": {
+        "BAS": "mob/94_BAS.png",
+        "ENC": "mob/94_ENC.png"
+      }
+    },
+    "95": {
+      "name": "Cradle Giant",
+      "images": {
+        "BAS": "mob/95_BAS.png",
+        "ENC": "mob/95_ENC.png"
+      }
+    },
+    "96": {
+      "name": "Stillborn Herald",
+      "images": {
+        "BAS": "mob/96_BAS.png",
+        "ENC": "mob/96_ENC.png"
+      }
+    },
+    "R1": {
+      "name": "Briar Wolves",
+      "images": {
+        "BAS": "mob/R1_BAS.png",
+        "ENC": "mob/R1_ENC.png"
+      }
+    },
+    "R2": {
+      "name": "Mourning Masks",
+      "images": {
+        "BAS": "mob/R2_BAS.png",
+        "ENC": "mob/R2_ENC.png"
+      }
+    },
+    "R3": {
+      "name": "Glass Burrowers",
+      "images": {
+        "BAS": "mob/R3_BAS.png",
+        "ENC": "mob/R3_ENC.png"
+      }
+    },
+    "R4": {
+      "name": "Frostbound Dead",
+      "images": {
+        "BAS": "mob/R4_BAS.png",
+        "ENC": "mob/R4_ENC.png"
+      }
+    },
+    "R5": {
+      "name": "Cathedral Serpents",
+      "images": {
+        "BAS": "mob/R5_BAS.png",
+        "ENC": "mob/R5_ENC.png"
+      }
+    }
+  },
+  "map": "map.png"
+}
