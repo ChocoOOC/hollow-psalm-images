@@ -572,3 +572,9 @@ Branch `refactor/short-image-paths`; main paths become available only after merg
 | `mob/R4_ENC.png` | 1178648 | `b48d767d0060002722de97ad3f2851fe9dd9b598d3118efc3734b4ebc7145492` |
 | `mob/R5_BAS.png` | 1245631 | `e35282bd9aeb68699be0ed80b222df16d49e293ab5a06c0367a44b9ebadf54fd` |
 | `mob/R5_ENC.png` | 1268608 | `59b2dd72c333c1eb0633a98c69dc57057bb71326d71ebf5617411115910c16f5` |
+
+## Banners
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `banner/A_s1.jpg` | 355978 | `83785902a112b192c5e8b9f99ec90f323740468441b8c3a3054695834ef7f9fd` |

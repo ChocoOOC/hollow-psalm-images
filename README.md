@@ -33,3 +33,7 @@ After merge, base URL: `https://raw.githubusercontent.com/ChocoOOC/hollow-psalm-
 For branch testing, base URL: `https://raw.githubusercontent.com/ChocoOOC/hollow-psalm-images/refs/heads/refactor/short-image-paths/`.
 
 Only use manifest-listed assets. Do not invent combinations. Backgrounds do not establish routes: T08 is not a physical passage to the Womb.
+
+## Link banner
+
+`banner/A_s1.jpg` — selected RB133 A_s1 banner, 2000x667 JPEG, uploaded unchanged.
